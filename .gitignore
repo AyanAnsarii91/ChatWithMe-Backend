@@ -1,0 +1,47 @@
+# -------------------
+# Node.js
+# -------------------
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-error.log*
+
+# -------------------
+# Environment Variables
+# -------------------
+.env
+
+# -------------------
+# Logs
+# -------------------
+logs/
+*.log
+
+# -------------------
+# Build Artifacts
+# -------------------
+dist/
+build/
+
+# -------------------
+# Uploaded Files (e.g. profile pics, attachments)
+# -------------------
+uploads/
+
+# -------------------
+# System Files
+# -------------------
+.DS_Store
+Thumbs.db
+
+# -------------------
+# VSCode/Editor Configs
+# -------------------
+.vscode/
+.idea/
+
+# -------------------
+# Temp or Cache
+# -------------------
+*.tmp
+.cache/
